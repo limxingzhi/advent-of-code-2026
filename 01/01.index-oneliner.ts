@@ -11,4 +11,4 @@ await Bun.file('./01/01.ids.txt').text().then((list) => list // parse input as t
   }), {}))
 .then(table => Object.entries(table).sort(([, countA], [, countB]) => countB - countA)) // sorting and parsing
 .then(arr => [arr.slice(0, 3),arr.slice(-3)]) // making two arrays to multiply, for part 1 and 2
-.then(arr => arr.map(vals => vals.reduce((a, b) => parseInt(a) * parseInt(b))).map(ans => console.log(ans)))
+.then(arr => arr.map(vals => console.log(vals.reduce((a, b) => parseInt(a) * parseInt(b)))))
