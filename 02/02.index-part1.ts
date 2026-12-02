@@ -42,8 +42,3 @@ while (program.length > 1) {
 
 console.log(distance)
 
-
-
-
-
-
